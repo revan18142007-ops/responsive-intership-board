@@ -1,0 +1,1 @@
+After running the website, save desktop.png and mobile.png screenshots in this folder. Then add the Markdown image links shown in README.md.

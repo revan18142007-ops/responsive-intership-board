@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Find beginner-friendly internships across technology domains.">
+  <title>Internship Board | Find your next opportunity</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to internship listings</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="Internship Board home">
+        <span class="brand-mark" aria-hidden="true">IB</span>
+        <span>Internship<span class="brand-accent">Board</span></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#opportunities">Opportunities</a>
+        <a href="#about">About</a>
+      </nav>
+      <a class="header-cta" href="#opportunities">Explore roles <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container hero-content">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> YOUR NEXT CHAPTER STARTS HERE</p>
+        <h1>Find an internship.<br><span>Build your future.</span></h1>
+        <p class="hero-copy">Discover learning opportunities, explore new domains and take the next step in your career.</p>
+        <a class="hero-link" href="#opportunities">Browse opportunities <span aria-hidden="true">↓</span></a>
+        <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+        <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="listing-section container" id="opportunities" aria-labelledby="listing-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">CURATED FOR LEARNERS</p>
+          <h2 id="listing-title">Explore internships</h2>
+          <p class="section-copy">Search roles and filter by the domain you want to explore.</p>
+        </div>
+        <p class="result-count" id="result-count" aria-live="polite">Loading opportunities…</p>
+      </div>
+
+      <form class="filter-panel" id="filter-form" role="search">
+        <div class="field search-field">
+          <label for="search-input">Search internships</label>
+          <div class="input-wrap">
+            <span class="input-icon" aria-hidden="true">⌕</span>
+            <input id="search-input" name="search" type="search" placeholder="Try “Frontend” or “Python”" autocomplete="off">
+            <button class="clear-search" id="clear-search" type="button" aria-label="Clear search" hidden>×</button>
+          </div>
+        </div>
+        <div class="field domain-field">
+          <label for="domain-filter">Domain</label>
+          <select id="domain-filter" name="domain">
+            <option value="all">All domains</option>
+            <option value="Web Development">Web Development</option>
+            <option value="Java Development">Java Development</option>
+            <option value="Python">Python</option>
+            <option value="Cloud Computing">Cloud Computing</option>
+            <option value="UI/UX Design">UI/UX Design</option>
+            <option value="Data Analytics">Data Analytics</option>
+          </select>
+        </div>
+        <button class="reset-button" id="reset-filters" type="button">Reset filters</button>
+      </form>
+
+      <div class="status-message" id="status-message" role="status" aria-live="polite" hidden></div>
+      <div class="internship-grid" id="internship-list" aria-label="Internship opportunities"></div>
+
+      <noscript>
+        <p class="noscript-message">This internship board needs JavaScript enabled to display and filter opportunities.</p>
+      </noscript>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="container about-inner">
+        <div>
+          <p class="eyebrow">START SMALL. GROW BIG.</p>
+          <h2>Every opportunity<br>is a chance to learn.</h2>
+        </div>
+        <p>Use this board to explore fictional sample opportunities and practise finding roles that match your interests. Always verify real opportunities directly with the organisation before applying.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true">IB</span><span>Internship<span class="brand-accent">Board</span></span></a>
+      <p>Built for learning · Sample listings are fictional</p>
+      <a href="#main-content">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <dialog class="details-dialog" id="details-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-top">
+      <span class="dialog-label">OPPORTUNITY DETAILS</span>
+      <button class="dialog-close" id="dialog-close" type="button" aria-label="Close details">×</button>
+    </div>
+    <div id="dialog-content"></div>
+  </dialog>
+</body>
+</html>
